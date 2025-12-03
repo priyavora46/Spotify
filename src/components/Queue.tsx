@@ -1,4 +1,4 @@
-import { PlayerContext } from "@/layouts/FrontendLayout";
+import { PlayerContext } from "@/layouts/FrontedLayout";
 import { Song } from "@/types/song";
 import Image from "next/image";
 import React, { useContext } from "react";

@@ -2,8 +2,8 @@
 
 import React, { useContext } from "react";
 import AllSongs from "@/components/AllSongs";
-import FrontendLayout from "@/layouts/FrontendLayout";
-import { PlayerContext } from "@/layouts/FrontendLayout";
+import FrontendLayout from "../layouts/FrontedLayout";
+import { PlayerContext } from "../layouts/FrontedLayout";
 
 function HomeContent() {
   const context = useContext(PlayerContext);

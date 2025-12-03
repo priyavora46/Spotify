@@ -4,7 +4,7 @@ import Link from "next/link";
 import React from "react";
 import { AiFillHome } from "react-icons/ai";
 import { BiLibrary } from "react-icons/bi";
-import { MdUpload, MdLibraryMusic } from "react-icons/md";
+import { MdUpload } from "react-icons/md";
 import useUserSession from "../../custom-hooks/useUserSession";
 
 export default function Sidebar() {
@@ -47,12 +47,16 @@ export default function Sidebar() {
           <p className="text-secondary-text text-sm mb-4">Your Playlists</p>
           {user ? (
             <div className="space-y-3">
-              <p className="text-secondary-text hover:text-white cursor-pointer text-sm">
+              {/* Liked Songs Link */}
+              <Link
+                href="/liked"
+                className="text-secondary-text hover:text-white cursor-pointer text-sm block"
+              >
                 Liked Songs
-              </p>
-              <p className="text-secondary-text hover:text-white cursor-pointer text-sm">
-                Recently Played
-              </p>
+              </Link>
+
+              
+              
             </div>
           ) : (
             <p className="text-secondary-text text-sm">Login to see your playlists</p>

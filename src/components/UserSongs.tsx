@@ -2,10 +2,10 @@
 
 import Image from "next/image";
 import React, { useContext, useEffect, useState } from "react";
-import { PlayerContext } from "@/layouts/FrontendLayout";
+import { PlayerContext } from "@/layouts/FrontedLayout";
 import { db } from "../../firebase/config";
 import { collection, query, where, getDocs, addDoc, serverTimestamp } from "firebase/firestore";
-import DeleteButton from "./DeleteButton";
+
 
 // Type for Song
 export interface Song {
